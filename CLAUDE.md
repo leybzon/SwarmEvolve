@@ -77,6 +77,10 @@ day-to-day loop is:
    Untrusted LLM binaries must not run on the host.
 6. Generate trace files for match visualization (opt-in via `--record <path>`)
 
+## Commits
+
+- Never commit with Claude as author or committer. Use the name and email of the person you are working for, and ask if you don't know them. Credit Claude only in a Co-Authored-By line.
+
 ## Testing
 
 - **Unit tests**: Test individual AI functions with mock game state
